@@ -1,0 +1,1 @@
+import{readFileSync as r}from'fs';let a=r(0,'utf8').replace(/\n$/,'').split('\n');if(a[0]||a.length>1){a.sort((x,y)=>(x.split('\t')[1]||'').localeCompare(y.split('\t')[1]||'',0,{numeric:1}));console.log(a.join('\n'))}
